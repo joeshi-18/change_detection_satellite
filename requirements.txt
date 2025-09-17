@@ -1,0 +1,9 @@
+rasterio
+numpy
+matplotlib
+scikit-image
+geopandas
+shapely
+scipy
+
+#&bY!t!n6Avtz8n8
